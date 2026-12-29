@@ -1,20 +1,23 @@
+# macOS
+.DS_Store
 
-###> symfony/framework-bundle ###
-/.env.local
-/.env.local.php
-/.env.*.local
-/config/secrets/prod/prod.decrypt.private.php
-/public/bundles/
-/var/
-/vendor/
-###< symfony/framework-bundle ###
+# Backend - Symfony
+/back/.env.local
+/back/.env.*.local
+/back/.env.local.php
+/back/var/
+/back/vendor/
+/back/.phpunit.cache/
+/back/public/bundles/
+/back/public/assets/
+/back/assets/vendor/
 
-###> phpunit/phpunit ###
-/phpunit.xml
-/.phpunit.cache/
-###< phpunit/phpunit ###
+# Frontend - Vue / Vite
+/front/node_modules/
+/front/dist/
+/front/.env.local
+/front/.env.*.local
 
-###> symfony/asset-mapper ###
-/public/assets/
-/assets/vendor/
-###< symfony/asset-mapper ###
+# IDE
+.idea/
+.vscode/
